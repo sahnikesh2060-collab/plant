@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Push Plant-AI to GitHub",
+      "type": "shell",
+      "command": "py",
+      "args": ["-3", "-u", ".vscode/push_to_github.py"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Install Plant-AI dependencies",
+      "type": "shell",
+      "command": "py",
+      "args": ["-3", "-m", "pip", "install", "-r", "requirements.txt"],
+      "options": {
+        "cwd": "${workspaceFolder}/Flask"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Plant-AI",
+      "type": "shell",
+      "command": "py",
+      "args": ["-3", "app.py"],
+      "options": {
+        "cwd": "${workspaceFolder}/Flask"
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}
